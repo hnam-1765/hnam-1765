@@ -2,7 +2,7 @@
 
 # Nam Hoai
 
-**AI Engineer working on LLMs, vision-language models, OCR/HTR, and reliable ML systems.**
+**AI Researcher working on LLMs, vision-language models, OCR/HTR, handwriting generation, and multimodal learning.**
 
 <a href="mailto:namdh1765@gmail.com">
   <img src="https://img.shields.io/badge/Email-namdh1765%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -19,23 +19,25 @@
 
 ## About Me
 
-I am an AI Engineer based in Ho Chi Minh City, Vietnam, studying at the University of Information Technology. My work focuses on practical AI systems: large language models, vision-language models, computer vision, handwriting recognition, and dependable training/evaluation workflows.
+I am an AI Researcher based in Ho Chi Minh City, Vietnam, studying at the University of Information Technology. My work focuses on large language models, vision-language models, computer vision, handwriting recognition/generation, and dependable training/evaluation workflows.
 
 I care about models that are not only accurate, but also measurable, reproducible, and useful in real-world document and multimodal understanding pipelines.
 
-## Research / Engineering Focus
+## Research Focus
 
 | Area | Current Interests |
 | --- | --- |
-| **LLMs & VLMs** | Multimodal reasoning, instruction tuning, evaluation, and deployment-oriented model workflows |
+| **LLMs & VLMs** | Multimodal reasoning, instruction tuning, evaluation, and research-oriented model workflows |
 | **OCR / HTR** | Handwriting recognition, document understanding, text extraction, and visual-language alignment |
+| **Handwriting Generation** | Synthetic handwriting data, style-aware generation, and document-level augmentation for recognition research |
 | **Computer Vision** | Image understanding, recognition pipelines, preprocessing, and robust evaluation |
 | **Model Optimization** | Distillation, efficient training, experiment tracking, and reproducible benchmarks |
-| **ML Engineering** | Dataset pipelines, inference services, tooling, and maintainable AI system design |
+| **Research Tooling** | Dataset pipelines, evaluation harnesses, experiment tracking, and reproducible benchmarks |
 
 ## Current Work
 
 - Building and evaluating pipelines for LLM/VLM-based document and handwriting understanding.
+- Exploring handwriting generation for synthetic data creation, augmentation, and recognition-focused evaluation.
 - Exploring model distillation and practical optimization for smaller, more deployable models.
 - Improving training, validation, and evaluation workflows for multimodal machine learning systems.
 
@@ -52,13 +54,13 @@ I care about models that are not only accurate, but also measurable, reproducibl
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-**Typical workflow:** dataset preparation, model training, evaluation design, experiment iteration, inference APIs, and deployment-ready packaging.
+**Typical workflow:** dataset preparation, model training, evaluation design, experiment iteration, research prototypes, and reproducible experiment packaging.
 
 ## Selected Projects / Repositories
 
 <!-- TODO: Add 3-5 selected repositories with one-line technical descriptions.
 Example format:
-- [Repository Name](https://github.com/hnam-1765/repository-name) - Short description of the model, dataset, pipeline, or engineering problem.
+- [Repository Name](https://github.com/hnam-1765/repository-name) - Short description of the model, dataset, pipeline, or research problem.
 -->
 
 Browse my public repositories here: [github.com/hnam-1765?tab=repositories](https://github.com/hnam-1765?tab=repositories)
@@ -66,8 +68,8 @@ Browse my public repositories here: [github.com/hnam-1765?tab=repositories](http
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hnam-1765&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Nam Hoai's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hnam-1765&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Nam Hoai's most used languages" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=hnam-1765&show_icons=true&hide_border=true&theme=default&rank_icon=github" alt="Nam Hoai GitHub stats" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hnam-1765&layout=compact&hide_border=true&theme=default&langs_count=8" alt="Nam Hoai top languages" />
 </div>
 
 ## Contact
