@@ -17,7 +17,7 @@ I work on generating and recognizing handwriting when labeled data is scarce, ma
 
 **[WriteViT: Handwritten Text Generation with Vision Transformer](https://doi.org/10.1016/j.eswa.2026.133742)**<br>
 **Dang Hoai Nam**, Huynh Tong Dang Khoa, Vo Nguyen Le Duy<br>
-*Expert Systems with Applications*, vol. 332, 2027 \[[page](https://hnam-1765.github.io/WriteViT/)\] \[[arXiv](https://arxiv.org/abs/2505.13235)\] \[[code](https://github.com/hnam-1765/WriteViT)\]
+*Expert Systems with Applications*, vol. 332, 2027 \[[page](https://hnam-1765.github.io/WriteViT/)\] \[[arXiv](https://arxiv.org/abs/2505.13235)\] \[[code](https://github.com/hnam-1765/WriteViT)\] \[[demo](https://huggingface.co/spaces/hoainam1706/WriteViT)\]
 
 **[FW-GAN: Frequency-Driven Handwriting Synthesis with Wave-Modulated MLP Generator](https://doi.org/10.1016/j.eswa.2025.130175)**<br>
 Huynh Tong Dang Khoa, **Dang Hoai Nam**, Vo Nguyen Le Duy<br>
